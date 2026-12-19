@@ -39,5 +39,13 @@
   },
   "engines": {
     "node": ">=24.12 <25"
+  },
+  "allowScripts": {
+    "@firebase/util@1.15.3": true,
+    "cypress@16.3.0": true,
+    "esbuild@0.28.2": true,
+    "fsevents@2.3.3": true,
+    "protobufjs@7.6.6": true,
+    "re2@1.27.1": true
   }
 }
