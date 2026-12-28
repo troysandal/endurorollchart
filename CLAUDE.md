@@ -8,7 +8,7 @@ Enduro Roll Charts: a web app for building Time Keeping Enduro route sheets and 
 
 ## Layout
 
-- `/` – Firebase project: `firestore.rules`, `firestore.indexes.json`, `firebase.json` (emulator ports: auth 9099, firestore 8080, hosting 5000).
+- `/` – Firebase project: `firestore.rules`, `firestore.indexes.json`, `firebase.json` (emulator ports: auth 9099, firestore 8080, hosting 5002).
 - `web/` – the web app; almost all code lives here, including all three kinds of tests (unit in `test/specs`, Firestore rules in `test/rules`, Cypress in `cypress/`). `web` is the only npm package (there is no root `package.json`); run every npm/npx command from there, and the Firebase CLI finds `../firebase.json` by itself.
 
 Firebase CLI is not installed globally; use `npx firebase` from `web`.
@@ -18,7 +18,7 @@ Firebase CLI is not installed globally; use `npx firebase` from `web`.
 All from `web/` unless noted.
 
 ```sh
-npm run dev            # alias of `npm run firebase`: starts auth/firestore/hosting emulators (Vite build via firebase frameworks), http://localhost:5000
+npm run dev            # alias of `npm run firebase`: starts auth/firestore/hosting emulators (Vite build via firebase frameworks), http://localhost:5002
 npm run build          # tsc && vite build --mode development
 npm run test:unit      # mocha: test/specs/test.*.ts (route sheet logic, no emulator needed)
 npm run test:rules     # mocha --config .mocharc.rules.cjs: test/rules/test.*.ts (Firestore rules; needs emulators running)

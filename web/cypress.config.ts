@@ -16,6 +16,6 @@ export default defineConfig({
       Object.assign(process.env, env)
       plugin(on, config, admin, {projectId: 'endurorollchart'})
     },
-    "baseUrl": "http://localhost:5000"
+    "baseUrl": "http://localhost:5002"
   },
 })

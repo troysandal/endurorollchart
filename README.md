@@ -4,7 +4,7 @@ A web app for creating Time Keeping Enduro Route Sheets and JART roll charts.
 ## About the App & Repository
 The app uses Firebase Firestore for data, Hosting for web site and Vite for builds. There is only one Firebase project, which we use for Production, all local development uses Firebase emulators.   `web` contains the main web app.
 
-- `/` - Firebase project: `firebase.json` (emulator ports: auth 9099, Firestore 8080, hosting 5000), `firestore.rules`, `firestore.indexes.json` and `.nvmrc`.
+- `/` - Firebase project: `firebase.json` (emulator ports: auth 9099, Firestore 8080, hosting 5002), `firestore.rules`, `firestore.indexes.json` and `.nvmrc`.
 - `web/` - the web app, where almost all the code lives:
   - `src/` - app source.
   - `public/` - static assets (images and stylesheets).
@@ -37,9 +37,9 @@ npm run firebase
 npx firebase logout
 npx firebase login
 
-# Once started open http://localhost:5000
+# Once started open http://localhost:5002
 # NOTE - You can't use Google sign-in via 127.0.0.1, use localhost
-open http://localhost:5000
+open http://localhost:5002
 ```
 
 ## Web App

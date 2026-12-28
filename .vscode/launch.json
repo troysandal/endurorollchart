@@ -4,7 +4,7 @@
       "name": "Launch Chrome",
       "request": "launch",
       "type": "chrome",
-      "url": "http://localhost:5000",
+      "url": "http://localhost:5002",
       "webRoot": "${workspaceFolder}/web/src"
     },
     {
